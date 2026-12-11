@@ -1,0 +1,20 @@
+name: ChunkBorder
+version: '${project.version}'
+main: com.chunkborder.ChunkBorderPlugin
+api-version: '26.3'
+description: Mostra as bordas da chunk com partículas só para quem ativou (funciona com jogadores Bedrock via Geyser).
+
+commands:
+  c:
+    description: Liga ou desliga as partículas de borda da chunk
+    usage: /<command> <on|off>
+    aliases: [chunkborder, bordas]
+    permission: chunkborder.use
+
+permissions:
+  chunkborder.use:
+    description: Permite usar /c on e /c off
+    default: true
+  chunkborder.admin:
+    description: Permite usar /c reload
+    default: op
