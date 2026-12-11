@@ -1,0 +1,43 @@
+# ChunkBorder - configuração
+# Depois de editar, use /c reload (ou reinicie o servidor).
+
+# Partícula usada nas bordas. Use o nome do enum do Paper (HAPPY_VILLAGER, END_ROD, FLAME, DUST...).
+# O Geyser traduz a partícula do Java para a equivalente no Bedrock.
+# Se uma partícula não aparecer para o jogador Bedrock, troque por outra (HAPPY_VILLAGER é a mais segura).
+particle: HAPPY_VILLAGER
+
+# Só usado quando particle: DUST
+dust-color: "#00FF55"
+dust-size: 1.5
+
+# De quantos em quantos ticks as partículas são reenviadas (20 ticks = 1 segundo).
+# Menor = linha mais contínua, mas mais pacotes por jogador.
+interval-ticks: 10
+
+# Quantos blocos acima e abaixo do jogador a borda é desenhada.
+vertical-range: 6
+
+# Distância vertical entre os anéis horizontais da borda (os 4 cantos têm linha contínua).
+# Menor = borda mais densa. 1 = todo bloco.
+vertical-step: 3
+
+# Só desenha blocos de borda a até X blocos de distância do jogador (economiza pacotes).
+max-distance: 20
+
+# false = a borda fica na chunk onde o jogador digitou /c on (digitar /c on de novo move para a chunk atual).
+# true  = a borda acompanha o jogador conforme ele muda de chunk.
+follow-player: false
+
+# true = só jogadores do Bedrock (Floodgate) podem usar o comando.
+only-bedrock: false
+
+messages:
+  prefix: "&8[&aChunk&8] &7"
+  enabled: "Bordas da chunk &e{x}, {z} &7ativadas (X &f{minX}&7 a &f{maxX}&7, Z &f{minZ}&7 a &f{maxZ}&7). Use &e/c off &7para desativar."
+  disabled: "Bordas da chunk desativadas."
+  already-off: "&cVocê não está com as bordas ativadas."
+  usage: "&cUse: &e/{label} <on|off>"
+  players-only: "&cApenas jogadores podem usar este comando."
+  no-permission: "&cVocê não tem permissão para usar este comando."
+  only-bedrock: "&cEste comando é exclusivo para jogadores do Bedrock."
+  reload: "Configuração recarregada."
